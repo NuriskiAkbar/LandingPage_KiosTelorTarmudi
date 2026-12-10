@@ -1,86 +1,200 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <title>KIOS TELOR TARMUDI</title>
+    <title>Kios Telor Tarmudi — Segar Setiap Hari</title>
 </head>
 <body>
-    <div class="main-container">
-        <header></header>
-        <main>
-            <div class="bannercontainer">
-                <div class="bannercontainer-text">
-                    <h5>Selamat Datang di</h5>
-                    <h1>KIOS TELOR TARMUDI</h1>  
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#beranda" class="brand">
+                <i class="fa-solid fa-egg"></i>
+                <span>Kios Telor Tarmudi</span>
+            </a>
+            <nav class="nav-links" aria-label="Navigasi Utama">
+                <a href="#beranda">Beranda</a>
+                <a href="#keunggulan">Keunggulan</a>
+                <a href="#lokasi">Lokasi</a>
+                <a href="#produk" class="nav-cta">Lihat Produk</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="beranda" class="bannercontainer">
+            <div class="banner-overlay"></div>
+            <div class="container bannercontainer-text">
+                <span class="hero-badge">Segar &amp; Berkualitas Setiap Hari</span>
+                <p class="hero-subtitle">Selamat Datang di</p>
+                <h1>KIOS TELOR TARMUDI</h1>
+                <p class="hero-desc">Menyediakan aneka telur pilihan yang segar, bersih, dan siap memenuhi kebutuhan harian maupun usaha Anda.</p>
+                <div class="hero-actions">
+                    <a href="#produk" class="btn-primary">
+                        <span>Lihat Daftar Harga</span>
+                        <i class="fa-solid fa-arrow-down"></i>
+                    </a>
                 </div>
-                <!--<div class="containerscrolldown">
-                    <div class="container">
-                        <h6>Scroll kebawah</h6>
-                        <i class="fa-arrow-down"></i>
-                    </div>
-                </div>-->
             </div>
-            <div class="container-menulist">
-                <h2>Tersedia</h2>
+        </section>
+
+        <section id="keunggulan" class="features-section">
+            <div class="container features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fa-solid fa-circle-check"></i></div>
+                    <h3>Kualitas Terjaga</h3>
+                    <p>Telur disortir setiap hari agar selalu segar dan utuh sampai di tangan Anda.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fa-solid fa-basket-shopping"></i></div>
+                    <h3>Pilihan Lengkap</h3>
+                    <p>Tersedia telur ayam negeri, telur puyuh, hingga telur ayam kampung.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fa-solid fa-tag"></i></div>
+                    <h3>Harga Bersahabat</h3>
+                    <p>Harga jujur dan bersaing, cocok untuk kebutuhan rumah tangga maupun kulakan.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="produk" class="container-menulist">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label">Daftar Produk</span>
+                    <h2>Tersedia</h2>
+                    <p class="section-desc">Pilihan telur segar dengan harga terbaik hari ini.</p>
+                </div>
+
                 <div class="menulist">
-                    <div class="list1">
-                        <img src="assets/drawable-hdpi/Mask Group 1.png" alt="">
-                        <ul>
-                            <li class="nama">Telur Ayam Negeri</li>
-                            <li class="jenis">Mentah</li>
-                            <li class="harga">Rp. 30.000/kg</li>
+                    <article class="product-card list1">
+                        <div class="card-image">
+                            <img src="assets/drawable-hdpi/Mask Group 1.png" alt="Telur Ayam Negeri">
+                        </div>
+                        <div class="card-body">
+                            <span class="jenis">Mentah</span>
+                            <h3 class="nama">Telur Ayam Negeri</h3>
+                            <p class="harga">Rp. 30.000<span>/kg</span></p>
+                        </div>
+                    </article>
+
+                    <article class="product-card list2">
+                        <div class="card-image">
+                            <img src="assets/drawable-hdpi/Mask Group 2.png" alt="Telur Puyuh">
+                        </div>
+                        <div class="card-body">
+                            <span class="jenis">Mentah / Matang</span>
+                            <h3 class="nama">Telur Puyuh</h3>
+                            <p class="harga">Rp. 1.000<span>/ 3 butir</span></p>
+                        </div>
+                    </article>
+
+                    <article class="product-card list3">
+                        <div class="card-image">
+                            <img src="assets/drawable-hdpi/Mask Group 3.png" alt="Telur Ayam Kampung">
+                        </div>
+                        <div class="card-body">
+                            <span class="jenis">Mentah</span>
+                            <h3 class="nama">Telur Ayam Kampung</h3>
+                            <p class="harga">Rp. 3.000<span>/butir</span></p>
+                        </div>
+                    </article>
+
+                    <article class="product-card list4">
+                        <div class="card-image">
+                            <img src="assets/drawable-hdpi/Mask Group 4.png" alt="Telur Ayam Negeri">
+                        </div>
+                        <div class="card-body">
+                            <span class="jenis">Mentah</span>
+                            <h3 class="nama">Telur Ayam Negeri</h3>
+                            <p class="harga">Rp. 30.000<span>/kg</span></p>
+                        </div>
+                    </article>
+
+                    <article class="product-card list5">
+                        <div class="card-image">
+                            <img src="assets/drawable-hdpi/Mask Group 5.png" alt="Telur Ayam Negeri">
+                        </div>
+                        <div class="card-body">
+                            <span class="jenis">Mentah</span>
+                            <h3 class="nama">Telur Ayam Negeri</h3>
+                            <p class="harga">Rp. 30.000<span>/kg</span></p>
+                        </div>
+                    </article>
+
+                    <article class="product-card list6">
+                        <div class="card-image">
+                            <img src="assets/drawable-hdpi/Mask Group 6.png" alt="Telur Ayam Negeri">
+                        </div>
+                        <div class="card-body">
+                            <span class="jenis">Mentah</span>
+                            <h3 class="nama">Telur Ayam Negeri</h3>
+                            <p class="harga">Rp. 30.000<span>/kg</span></p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="lokasi" class="location-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label">Lokasi Kami</span>
+                    <h2>Kunjungi Kios</h2>
+                    <p class="section-desc">Datang langsung ke kios kami untuk mendapatkan telur segar pilihan setiap hari.</p>
+                </div>
+
+                <div class="location-grid">
+                    <div class="location-info">
+                        <h3>Informasi Kios</h3>
+                        <ul class="info-list">
+                            <li class="info-item">
+                                <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div>
+                                    <strong>Alamat</strong>
+                                    <p>Kleben, Brebes, Kec. Brebes, Kabupaten Brebes, Jawa Tengah 52212</p>
+                                </div>
+                            </li>
+                            <li class="info-item">
+                                <div class="info-icon"><i class="fa-solid fa-clock"></i></div>
+                                <div>
+                                    <strong>Jam Operasional</strong>
+                                    <p>Setiap Hari, 06.00 – 20.00 WIB</p>
+                                </div>
+                            </li>
                         </ul>
+                        <a href="https://maps.google.com/?q=Kios+Telor+Tarmudi" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                            <i class="fa-solid fa-map-location-dot"></i>
+                            <span>Buka di Google Maps</span>
+                        </a>
                     </div>
-                    <div class="list2">
-                        <img src="assets/drawable-hdpi/Mask Group 2.png" alt="">
-                        <ul>
-                            <li class="nama">Telur Puyuh</li>
-                            <li class="jenis">Mentah / Matang</li>
-                            <li class="harga">Rp. 1.000/ 3 butir</li>
-                        </ul>
-                    </div>
-                    <div class="list3">
-                        <img src="assets/drawable-hdpi/Mask Group 3.png" alt="">
-                        <ul>
-                            <li class="nama">Telur Ayam Kampung</li>
-                            <li class="jenis">Mentah</li>
-                            <li class="harga">Rp. 3.000/butir</li>
-                        </ul>
-                    </div>
-                    <div class="list4">
-                        <img src="assets/drawable-hdpi/Mask Group 4.png" alt="">
-                        <ul>
-                            <li class="nama">Telur Ayam Negeri</li>
-                            <li class="jenis">Mentah</li>
-                            <li class="harga">Rp. 30.000/kg</li>
-                        </ul>
-                    </div>
-                    <div class="list5">
-                        <img src="assets/drawable-hdpi/Mask Group 5.png" alt="">
-                        <ul>
-                            <li class="nama">Telur Ayam Negeri</li>
-                            <li class="jenis">Mentah</li>
-                            <li class="harga">Rp. 30.000/kg</li>
-                        </ul>
-                    </div>
-                    <div class="list6">
-                        <img src="assets/drawable-hdpi/Mask Group 6.png" alt="">
-                        <ul>
-                            <li class="nama">Telur Ayam Negeri</li>
-                            <li class="jenis">Mentah</li>
-                            <li class="harga">Rp. 30.000/kg</li>
-                        </ul>
+
+                    <div class="map-wrapper">
+                        <iframe
+                            src="https://maps.google.com/maps?q=Kios+Telor+Tarmudi&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Peta Lokasi Kios Telor Tarmudi">
+                        </iframe>
                     </div>
                 </div>
             </div>
-        </main>
-        <footer></footer>
-    </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <strong>Kios Telor Tarmudi</strong>
+                <p>Telur segar berkualitas untuk kebutuhan Anda setiap hari.</p>
+            </div>
+            <p class="footer-copy">&copy; 2026 Kios Telor Tarmudi. Semua hak dilindungi.</p>
+        </div>
+    </footer>
 </body>
 </html>
